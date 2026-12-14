@@ -23,7 +23,7 @@
     "docker:build-dev": "docker build . -f ./dockerfiles/Dockerfile.dev -t web-serve/react-app-dev"
   },
   "dependencies": {
-    "@nestjs/common": "^9.0.0",
+    "@nestjs/common": "^10.4.16",
     "@nestjs/core": "^9.0.0",
     "@nestjs/platform-express": "^9.0.0",
     "@nestjs/serve-static": "^3.0.0",
